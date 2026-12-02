@@ -1,0 +1,21 @@
+class Publication:
+    def __init__(self, title: str, author: str):
+        self.title = title
+        self.author = author
+
+    @property
+    def get_title(self):
+        return self.title
+    
+    @property
+    def get_author(self):
+        return self.author
+
+    #@
+    #def set_title(self, title: str):
+
+class Book(Publication):
+    pass
+
+class Magazine(Publication):
+    pass

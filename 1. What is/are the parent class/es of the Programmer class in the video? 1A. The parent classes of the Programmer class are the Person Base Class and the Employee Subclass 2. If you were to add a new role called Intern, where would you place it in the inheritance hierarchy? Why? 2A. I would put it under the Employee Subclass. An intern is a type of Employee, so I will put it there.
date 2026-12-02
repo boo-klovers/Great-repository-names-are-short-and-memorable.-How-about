@@ -1,0 +1,5 @@
+1. What is/are the parent class/es of the Programmer class in the video?
+1A. The parent classes of the Programmer class are the Person Base Class and the Employee Subclass
+2. If you were to add a new role called Intern, where would you place it in the inheritance
+hierarchy? Why?
+2A. I would put it under the Employee Subclass. An intern is a type of Employee, so I will put it there.
